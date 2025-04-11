@@ -8,6 +8,7 @@ import select
 import termios
 import tty
 import threading
+import time
 from hal.hal_buttons import ButtonHAL, ButtonEvent
 
 
@@ -83,7 +84,7 @@ class ButtonDriverKeyboard(ButtonHAL):
                 return ButtonEvent.NONE
         
         # Blocking mode
-        start_time = threading.time.time()
+        start_time = time.time()
         while True:
             with self._lock:
                 if self._button_queue:
@@ -91,7 +92,7 @@ class ButtonDriverKeyboard(ButtonHAL):
             
             # Check timeout
             if timeout is not None:
-                if threading.time.time() - start_time > timeout:
+                if time.time() - start_time > timeout:
                     return ButtonEvent.NONE
             
             # Sleep briefly to avoid busy waiting
