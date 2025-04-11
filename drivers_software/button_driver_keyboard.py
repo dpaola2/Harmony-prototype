@@ -96,7 +96,7 @@ class ButtonDriverKeyboard(ButtonHAL):
                     return ButtonEvent.NONE
             
             # Sleep briefly to avoid busy waiting
-            threading.time.sleep(0.1)
+            time.sleep(0.1)
     
     def has_button_press(self):
         """
