@@ -1,0 +1,10 @@
+- **Follow PEP 8 Styling**: Keep consistent indentation, naming conventions, and line length to ensure readability and standardization.  
+- **Use Clear, Descriptive Names**: Variables, functions, and classes should reflect their purpose and be as self-documenting as possible.  
+- **Keep Functions Short and Focused**: Adhere to the “single responsibility principle” to improve maintainability and testing.  
+- **Avoid Deep Nesting**: Use early returns or guard clauses to reduce complexity and improve clarity.  
+- **Document Public Interfaces**: Provide docstrings for all HAL interfaces and key classes to clarify usage and contract expectations.  
+- **Minimize Global State**: Encapsulate data in classes or modules, which simplifies debugging and future refactoring.  
+- **Practice Consistent Error Handling**: Use a clear strategy for raising and catching exceptions, especially in hardware-related or I/O operations.  
+- **Leverage Type Hints (When Feasible)**: In Python 3+, type hints can improve clarity and enable better tooling support.  
+- **Ensure Cross-Compatibility**: Aim for MicroPython-friendly constructs by avoiding libraries or features unavailable in MicroPython.  
+- **Regularly Refactor & Review**: Perform frequent code reviews and refactoring sessions to maintain simplicity, reduce technical debt, and align with these conventions.
